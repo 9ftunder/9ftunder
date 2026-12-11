@@ -1,4 +1,4 @@
-![Hi, I'm Mirai](https://capsule-render.vercel.app/api?type=soft&color=0:8E7CFF,100:FF8FB1&height=120&text=Hi,%20I'm%20Mirai&fontSize=40&fontColor=ffffff)
+![Hi, I'm Mirai](https://capsule-render.vercel.app/api?type=soft&color=0:000000,100:B3001B&height=120&text=Hi,%20I'm%20Mirai&fontSize=40&fontColor=ffffff)
 
 Student, UI/UX designer, learning to code 🌱
 
