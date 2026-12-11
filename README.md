@@ -13,4 +13,4 @@ HTML & CSS, a little JS, TS and C++
 ## 📚 Learning
 ![Python, C#, PostgreSQL](https://skillicons.dev/icons?i=py,cs,postgres)
 
-![](https://capsule-render.vercel.app/api?type=egg&height=300&color=0%3A000000%2C100%3Aff0000&section=footer&reversal=false&textBg=false&fontColor=FFF&fontSize=70&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&stroke=0000&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60)
+![](https://capsule-render.vercel.app/api?type=wave&height=300&color=0%3A000000%2C100%3Aff0000&section=footer&reversal=false&textBg=false&fontColor=FFF&fontSize=70&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&stroke=0000&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60)
